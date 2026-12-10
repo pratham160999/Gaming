@@ -5,7 +5,7 @@ export function SiteHeader() {
         Gaming
       </a>
       <nav aria-label="Main">
-        <a href="#games" className="text-sm text-muted transition-colors hover:text-foreground">
+        <a href="/#games" className="text-sm text-muted transition-colors hover:text-foreground">
           Games
         </a>
       </nav>
